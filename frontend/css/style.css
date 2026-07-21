@@ -1,0 +1,27 @@
+/* small custom tweaks on top of tailwind */
+
+.status-badge {
+    @apply px-2.5 py-0.5 rounded-full text-xs font-medium;
+}
+
+.status-open {
+    @apply bg-green-100 text-green-700;
+}
+
+.status-inprogress {
+    @apply bg-yellow-100 text-yellow-700;
+}
+
+.status-closed {
+    @apply bg-gray-100 text-gray-600;
+}
+
+/* ticket card hover effect */
+.ticket-card {
+    transition: box-shadow 0.15s ease, transform 0.1s ease;
+}
+
+.ticket-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transform: translateY(-1px);
+}
