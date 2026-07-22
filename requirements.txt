@@ -1,6 +1,6 @@
-fastapi==0.115.0
-uvicorn==0.30.0
-sqlalchemy==2.0.31
-pydantic==2.8.2
-python-dotenv==1.0.1
-python-multipart==0.0.9
+fastapi==0.103.2
+uvicorn==0.23.2
+sqlalchemy==2.0.20
+pydantic==1.10.13
+python-dotenv==1.0.0
+python-multipart==0.0.6
